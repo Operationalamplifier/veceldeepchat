@@ -1,0 +1,5 @@
+{
+  "name": "DeepSeek Persona Chat",
+  "description": "A versatile AI chat interface powered by DeepSeek API, featuring multiple persona modes and real-time streaming.",
+  "requestFramePermissions": []
+}
